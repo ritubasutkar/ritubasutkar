@@ -1,0 +1,228 @@
+
+<html>
+<head>
+    <title>Weekly Schedule Planner</title>
+    <style>
+     :root {
+            --bg-gradient: linear-gradient(135deg, #ece9e6 0%, #ffffff 100%);
+            --glass-bg: rgba(255, 255, 255, 0.95);
+            --primary: #121212;
+            --accent: #b8860b;
+            --text-muted: #666;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--bg-gradient);
+            color: var(--primary);
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .wrapper {
+            width: 100%;
+            max-width: 1100px;
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        .header-section {
+            text-align: left;
+            margin-bottom: 30px;
+            border-left: 4px solid var(--primary);
+            padding-left: 20px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin: 0;
+            letter-spacing: -1.5px;
+            text-transform: uppercase;
+        }
+
+        .description {
+            color: var(--accent);
+            font-size: 0.9rem;
+            letter-spacing: 2px;
+            font-weight: 600;
+            margin-top: 5px;
+        }
+
+        .table-container {
+            background: var(--glass-bg);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.1);
+            backdrop-filter: blur(10px);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th {
+            background: var(--primary);
+            color: #fff;
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            padding: 20px 15px;
+            letter-spacing: 1px;
+        }
+
+        td {
+            padding: 20px 15px;
+            border-bottom: 1px solid #f0f0f0;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+        }
+
+        .time-col {
+            font-weight: 700;
+            color: var(--primary);
+            background: #fdfdfd;
+            border-right: 1px solid #eee;
+            width: 120px;
+            text-align: center;
+        }
+
+
+        tr:hover td {
+            background: #fafafa;
+            color: var(--accent);
+            transform: scale(1.01);
+            cursor: default;
+        }
+
+        tr:hover .time-col {
+            background: var(--primary);
+            color: #fff;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @media (max-width: 900px) {
+            td, th { padding: 12px 8px; font-size: 0.75rem; }
+            h1 { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+<div class="wrapper">
+        <div class="header-section">
+            <h1>Weekly Time Table</h1>
+            <div class="description">DESIGN WEEKLY SCHEDULE USING TIME TABLE</div>
+        </div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Time</th>
+                    <th>Mon</th>
+                    <th>Tue</th>
+                    <th>Wed</th>
+                    <th>Thu</th>
+                    <th>Fri</th>
+                    <th>Sat/Sun</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="time-col">07:00 AM</td>
+                    <td>Wake up</td>
+                    <td>Wake up</td>
+                    <td>Wake up</td>
+                    <td>Wake up</td>
+                    <td>Wake up</td>
+                    <td>Sleep</td>
+                </tr>
+                
+                <tr>
+                    <td class="time-col">08:00 AM</td>
+                    <td>Breakfast</td>
+                    <td>Breakfast</td>
+                    <td>Breakfast</td>
+                    <td>Breakfast</td>
+                    <td>Breakfast</td>
+                    <td>Wake up</td>
+                </tr>
+                
+                <tr>
+                    <td class="time-col">09:30 AM</td>
+                    <td>Go to college</td>
+                    <td>Go to college</td>
+                    <td>Go to college</td>
+                    <td>Go to college</td>
+                    <td>Go to college</td>
+                    <td>Gardening</td>
+                </tr>
+                <tr>
+                    <td class="time-col">10:00 AM</td>
+                    <td>College</td>
+                    <td>College</td>
+                    <td>College</td>
+                    <td>College</td>
+                    <td>College</td>
+                    <td>House Chores</td>
+                </tr>
+               
+                </tr>
+                <tr>
+                    <td class="time-col">06:30 PM</td>
+                    <td>TV time</td>
+                    <td>TV time</td>
+                    <td>TV time</td>
+                    <td>TV time</td>
+                    <td>TV time</td>
+                    <td>Hobby</td>
+                </tr>
+                <tr>
+                    <td class="time-col">07:00 PM</td>
+                    <td>Study</td>
+                    <td>Study</td>
+                    <td>Study</td>
+                    <td>Study</td>
+                    <td>Study</td>
+                    <td>TV time</td>
+                </tr>
+                <tr>
+                    <td class="time-col">09:00 PM</td>
+                    <td>Dinner</td>
+                    <td>Dinner</td>
+                    <td>Dinner</td>
+                    <td>Dinner</td>
+                    <td>Dinner</td>
+                    <td>Dinner</td>
+                </tr>
+                <tr>
+                    <td class="time-col">09:30 PM</td>
+                    <td>Revision</td>
+                    <td>Revision</td>
+                    <td>Revision</td>
+                    <td>Revision</td>
+                    <td>Revision</td>
+                    <td>Revision</td>
+                </tr>
+                <tr>
+                    <td class="time-col">11:00 PM</td>
+                    <td>Sleep</td>
+                    <td>Sleep</td>
+                    <td>Sleep</td>
+                    <td>Sleep</td>
+                    <td>Sleep</td>
+                    <td>Sleep</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+</body>
+</html>
